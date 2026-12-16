@@ -1,5 +1,13 @@
 /* Edit the css file to customize the look */
 
 /* .nepcal-label {
-    
+
 } */
+
+/* The calendar popup reuses GNOME Shell's date menu classes
+   (.datemenu-today-button, .calendar, .calendar-day, ...), so it follows the
+   shell theme. This only lays out the header and the grid. */
+.nepcal-popup {
+  padding: 4px;
+  spacing: 6px;
+}
