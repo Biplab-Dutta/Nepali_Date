@@ -1,7 +1,7 @@
 {
-  "description": "Shows nepali date on the top status area.",
+  "description": "Shows nepali date on the top status area and displays a calendar when clicked.",
   "name": "Nepali Date",
-  "shell-version": ["48", "49", "50"],
+  "shell-version": ["48", "49", "50", "51"],
   "url": "https://github.com/Biplab-Dutta/Nepali_Date",
   "uuid": "nepali-date@biplab",
   "version": 26
