@@ -21,7 +21,7 @@ A light weight GNOME Shell extension for Linux that displays the current **Nepal
 If the video doesn't play, [watch the demo here](assets/nepali_date_demo.mp4).
 
 ## Customisations
-If you want to customize the look and feel to your preference, then navigate to `~/.local/share/gnome-shell/extensions/nepali-date@biplab/` and add a `css` file. You can also edit `extension.js` file if you know what you are doing because it might break the extension if improperly configured.
+If you want to customize the look and feel to your preference, then navigate to `~/.local/share/gnome-shell/extensions/nepali-date@biplab/` and add a `css` file. You can also edit the JavaScript files if you know what you are doing because it might break the extension if improperly configured.
 
 It is important that after saving the changes, you logout and log back in to see the changes.
 
