@@ -1,4 +1,4 @@
-A light weight GNOME Shell extension for Linux that displays the current **Nepali (Bikram Sambat)** date in the top panel and opens a **native GNOME-styles calendar popup** when clicked.
+A light weight GNOME Shell extension for Linux that displays the current **Nepali (Bikram Sambat)** date in the top panel and opens a **native GNOME-styled calendar popup** when clicked.
 
 ## Features
 * **Top Panel Date:** Displays today's Bikram Sambat date cleanly next to the system clock.
